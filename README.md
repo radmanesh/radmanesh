@@ -110,15 +110,15 @@ I love to read, both fiction and non-fiction, and I'm always exploring new techn
 <!--END_SECTION:activity-->
 
 <!--RECENT_ACTIVITY:last_update-->
-Last Updated: Sunday, December 13th, 2026, 3:58:07 AM
+Last Updated: Monday, December 14th, 2026, 3:21:43 AM
 <!--RECENT_ACTIVITY:last_update_end-->
 
 <!--RECENT_ACTIVITY:start-->
-1. ⬆️ Pushed undefined commit(s) to [radmanesh/portfolio](https://github.com/radmanesh/portfolio)
-2. ⬆️ Pushed undefined commit(s) to [radmanesh/portfolio](https://github.com/radmanesh/portfolio)
-3. ❌ Closed PR [#61](undefined) in [radmanesh/portfolio](https://github.com/radmanesh/portfolio)
-4. ❌ Closed PR [#60](undefined) in [radmanesh/portfolio](https://github.com/radmanesh/portfolio)
-5. 🔴 Requested 1 change(s) for [#60](https://github.com/radmanesh/portfolio/pull/60#pullrequestreview-6303431990) in [radmanesh/portfolio](https://github.com/radmanesh/portfolio)
+1. ⭐ Starred [radmanesh/Autism-Spectrum-Disorder-Prediction](https://github.com/radmanesh/Autism-Spectrum-Disorder-Prediction)
+2. ⭐ Starred [radmanesh/Design2Code-HARD-hf](https://github.com/radmanesh/Design2Code-HARD-hf)
+3. ⭐ Starred [radmanesh/design2code-bench](https://github.com/radmanesh/design2code-bench)
+4. ⭐ Starred [radmanesh/design2code-agent](https://github.com/radmanesh/design2code-agent)
+5. ⭐ Starred [ounlp/Responsive-Bench](https://github.com/ounlp/Responsive-Bench)
 <!--RECENT_ACTIVITY:end-->
 
 ---
